@@ -35,4 +35,9 @@ cs_add_executable(depth_img_publisher src/depth_img_publisher.cpp)
 target_link_libraries(depth_img_publisher ${PROJECT_NAME} ${OpenCV_LIBRARIES} ${PCL_LIBRARIES})
 
 cs_install()
+
+install(DIRECTORY config/
+  DESTINATION ${CATKIN_PACKAGE_SHARE_DESTINATION}/config
+)
+
 cs_export(LIBRARIES)
